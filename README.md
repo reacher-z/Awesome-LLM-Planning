@@ -228,6 +228,7 @@ An overview of LLM-based agent planning, covering its definition, methods, evalu
 ### 2.1 Datasets
 #### 2.1.1 Digital Scenarios
 ##### 2.1.1.1 Web Navigation
+* **ClawBench: Can AI Agents Complete Everyday Online Tasks?** [![arXiv](https://img.shields.io/badge/arXiv-2026.04-red)](https://arxiv.org/abs/2604.08523) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/reacher-z/ClawBench) [![Project](https://img.shields.io/badge/Project-claw--bench.com-blue)](https://claw-bench.com)
 * **WebLINX: Real-World Website Navigation with Multi-Turn Dialogue** [![ICML](https://img.shields.io/badge/ICML-2024-red)](https://arxiv.org/abs/2402.05930) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/McGill-NLP/weblinx)
 * **WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models** [![ACL](https://img.shields.io/badge/ACL-2024-red)](https://arxiv.org/abs/2401.13919) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/MinorJerry/WebVoyager)
 * **VisualWebArena: Evaluating Multimodal Agents on Realistic Visual Web Tasks** [![ACL](https://img.shields.io/badge/ACL-2024-red)](https://arxiv.org/abs/2401.13649) [![Code](https://img.shields.io/badge/Code-GitHub-blue)](https://github.com/web-arena-x/visualwebarena)
@@ -416,4 +417,3 @@ The performance comparison of different models and methods in embodied.This refe
 * **Unlocking the Future: Exploring Look-Ahead Planning Mechanistic Interpretability in Large Language Models** [![EMNLP](https://img.shields.io/badge/EMNLP-2024-red)](https://arxiv.org/abs/2406.16033)
 * **ALPINE: Unveiling the Planning Capability of Autoregressive Learning in Language Models** [![NeurIPS](https://img.shields.io/badge/NeurIPS-2024-red)](https://arxiv.org/abs/2405.09220)
 * **Iteration Head: A Mechanistic Study of Chain-of-Thought** [![NeurIPS](https://img.shields.io/badge/NeurIPS-2024-red)](https://arxiv.org/abs/2406.02128)
-
